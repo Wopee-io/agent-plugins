@@ -1,8 +1,7 @@
 {
   "mcpServers": {
     "wopee": {
-      "command": "npx",
-      "args": ["-y", "wopee-mcp@latest"]
+      "url": "https://mcp.wopee.io/mcp"
     }
   }
 }

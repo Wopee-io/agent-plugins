@@ -1,9 +1,9 @@
 # Wopee.io plugin
 
-The Wopee.io MCP server (`wopee-mcp`) and the `wopee-setup` skill for Claude Code and Codex.
+The Wopee.io MCP server and the `wopee-setup` skill for Claude Code and Codex.
 
-- `mcp/claude.json` starts the server through `bin/wopee-mcp.mjs`, which runs `npx -y wopee-mcp@latest` the right way on every OS. `mcp/codex.json` runs `npx` directly.
-- `skills/wopee-setup` connects the repository with `npx -y @wopee-io/init@latest --env-only`. The key goes to a git-ignored `.env`, never into the chat or a config.
+- `mcp/claude.json` and `mcp/codex.json` add the remote server `https://mcp.wopee.io/mcp`. The client signs in with OAuth; there is no API key in any config.
+- `skills/wopee-setup` guides the sign-in and checks the connection. On request it writes the key the test SDKs and CI need with `npx -y @wopee-io/init@latest --env-only`, to a git-ignored `.env`, never into the chat or a config.
 
 In Claude Code 2.1.275 or later, install it in one step:
 
