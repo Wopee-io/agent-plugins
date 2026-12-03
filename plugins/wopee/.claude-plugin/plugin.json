@@ -1,7 +1,7 @@
 {
   "name": "wopee",
   "displayName": "Wopee.io",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Connect your coding agent to Wopee.io: generate and run tests of your web app in the cloud and read the verdicts, from the chat.",
   "author": {
     "name": "Wopee.io",

@@ -1,6 +1,6 @@
 {
   "name": "wopee",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Connect your coding agent to Wopee.io: generate and run tests of your web app in the cloud and read the verdicts, from the chat.",
   "author": {
     "name": "Wopee.io",
@@ -15,7 +15,7 @@
   "interface": {
     "displayName": "Wopee.io",
     "shortDescription": "Generate, run and read web app tests in the cloud from your editor",
-    "longDescription": "Wopee.io runs AI testing agents against your web app in the cloud. This plugin adds the Wopee.io MCP server and a setup skill: connect a repository to your Wopee.io project with one browser approval (no API key in the chat), then explore the app, generate user stories and test cases, run them on Wopee.io's runners and read the verdicts with evidence.",
+    "longDescription": "Wopee.io runs AI testing agents against your web app in the cloud. This plugin adds the remote Wopee.io MCP server and a setup skill: sign in once in the browser and pick your Wopee.io project (no API key anywhere), then explore the app, generate user stories and test cases, run them on Wopee.io's runners and read the verdicts with evidence.",
     "developerName": "Wopee.io",
     "category": "Developer Tools",
     "capabilities": ["Read", "Write"],

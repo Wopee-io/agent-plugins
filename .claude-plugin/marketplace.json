@@ -10,7 +10,7 @@
       "name": "wopee",
       "source": "./plugins/wopee",
       "description": "Connect your coding agent to Wopee.io: generate and run tests of your web app in the cloud and read the verdicts, from the chat.",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "category": "testing",
       "keywords": ["testing", "qa", "e2e", "playwright", "visual-testing", "mcp", "wopee"]
     }
